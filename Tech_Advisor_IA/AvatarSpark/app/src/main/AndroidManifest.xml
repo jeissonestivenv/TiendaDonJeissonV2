@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.avatarspark">
+
+    <!-- Permisos de ubicación -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- Permisos de red (recomendado para AdMob y Google Sign-In) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ia_tech"
+        android:label="Tech IA"
+        android:roundIcon="@drawable/ia_tech"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AvatarSpark">
+
+        <!-- ID de AdMob (prueba) -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713" />
+
+        <!-- Versión de Google Play Services (requerida por algunas APIs de Google) -->
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <!-- Pantalla inicial -->
+        <activity
+            android:name=".activities.activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Actividades de autenticación -->
+        <activity
+            android:name=".activities.activities.AdminUser"
+            android:exported="true" />
+        <activity
+            android:name=".activities.activities.Login_user"
+            android:exported="true" />
+        <activity
+            android:name=".activities.activities.LoginAdmin"
+            android:exported="true" />
+        <activity
+            android:name=".activities.activities.RegisterUser"
+            android:exported="true" />
+
+        <!-- Bienvenidas -->
+        <activity
+            android:name=".activities.activities.Welcome"
+            android:exported="true" />
+        <activity
+            android:name=".activities.activities.WelcomeAdmin"
+            android:exported="true" />
+
+        <!-- Actividades de usuario -->
+        <activity
+            android:name=".activities.activities.ProfileUser"
+            android:exported="true" />
+        <activity
+            android:name=".activities.activities.ProductosUser"
+            android:exported="true" />
+        <activity
+            android:name=".activities.activities.CarritoUser"
+            android:exported="true" />
+        <activity
+            android:name=".activities.activities.TiendasUser"
+            android:exported="true" />
+
+        <!-- Actividades de administrador -->
+        <activity
+            android:name=".activities.activities.ProfileAdmin"
+            android:exported="true" />
+        <activity
+            android:name=".activities.activities.ProductosAdmin"
+            android:exported="true" />
+        <activity
+            android:name=".activities.activities.Catidad"
+            android:exported="true" />
+
+        <activity
+            android:name=".activities.activities.EditProfileActivity"
+            android:exported="true"/>
+
+        <activity
+            android:name=".activities.activities.AdminEditUserActivity"
+            android:exported="true"/>
+
+    </application>
+
+</manifest>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="usuarios_demo">
+        <item>Usuario 1</item>
+        <item>Usuario 2</item>
+        <item>Usuario 3</item>
+        <item>Usuario 4</item>
+        <item>Usuario 5</item>
+    </string-array>
+
+    <string-array name="productos_demo">
+        <item>Laptop HP Envy 14"</item>
+        <item>Monitor Dell Ultrasharp 27"</item>
+        <item>Smartwatch Galaxy Watch 6</item>
+        <item>Mouse Gamer Razer Basilisk V3</item>
+        <item>Auriculares Sony WH-CH520</item>
+        <item>Teclado Mecánico Logitech G PRO</item>
+    </string-array>
+
+</resources>

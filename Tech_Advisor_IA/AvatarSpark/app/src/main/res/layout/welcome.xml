@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Encabezado -->
+    <TextView
+        android:id="@+id/txtTituloApp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="Tech Advisor IA"
+        android:textColor="@color/Blue"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Imagen o Avatar -->
+    <ImageView
+        android:id="@+id/imgAvatar"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_marginTop="16dp"
+        android:contentDescription="Avatar de usuario"
+        app:layout_constraintTop_toBottomOf="@id/txtTituloApp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@drawable/ia_tech" />
+
+    <!-- Bienvenida -->
+    <TextView
+        android:id="@+id/txtBienvenida"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="¡Bienvenido de nuevo!"
+        android:textColor="@color/Blue"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/imgAvatar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Mensaje creativo -->
+    <TextView
+        android:id="@+id/txtMensajeCreativo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Tu espacio inteligente está listo para ti.\nGestiona tus productos, descubre tiendas cercanas y conversa con tu asistente IA cuando lo necesites."
+        android:textColor="#666666"
+        android:textSize="14sp"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/txtBienvenida"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_percent="0.85" />
+
+    <!-- Botones de acción -->
+    <LinearLayout
+        android:id="@+id/layoutBotones"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/txtMensajeCreativo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_percent="0.8">
+
+        <!-- Mi Perfil -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPerfil"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="👤  Mi Perfil"
+            android:textColor="@color/Blue"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:gravity="center"
+            app:backgroundTint="@color/white"
+            app:strokeColor="@color/Blue"
+            app:strokeWidth="2dp"
+            app:cornerRadius="12dp" />
+
+        <!-- Productos -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnProductos"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:text="🛍️  Productos"
+            android:textColor="@color/Blue"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:gravity="center"
+            app:backgroundTint="@color/white"
+            app:strokeColor="@color/Blue"
+            app:strokeWidth="2dp"
+            app:cornerRadius="12dp" />
+
+        <!-- Tiendas Cercanas -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTiendas"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:text="📍  Tiendas Cercanas"
+            android:textColor="@color/Blue"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:gravity="center"
+            app:backgroundTint="@color/white"
+            app:strokeColor="@color/Blue"
+            app:strokeWidth="2dp"
+            app:cornerRadius="12dp" />
+
+        <!-- Carrito de Compras -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCarrito"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:text="🛒  Carrito de Compras"
+            android:textColor="@color/Blue"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:gravity="center"
+            app:backgroundTint="@color/white"
+            app:strokeColor="@color/Blue"
+            app:strokeWidth="2dp"
+            app:cornerRadius="12dp" />
+
+        <!-- Habla con la IA -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnIA"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:text="💬  Habla con la IA"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:gravity="center"
+            app:backgroundTint="@color/Blue"
+            app:cornerRadius="12dp" />
+
+        <!-- Ubicación en tiempo real -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUbicacion"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:text="📡  Ubicación en Tiempo Real"
+            android:textColor="@color/Blue"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:gravity="center"
+            app:backgroundTint="@color/white"
+            app:strokeColor="@color/Blue"
+            app:strokeWidth="2dp"
+            app:cornerRadius="12dp" />
+
+
+    </LinearLayout>
+
+    <!-- Pie -->
+    <TextView
+        android:id="@+id/txtCerrarSesion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="Cerrar sesión"
+        android:textColor="#888888"
+        android:textSize="12sp"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
